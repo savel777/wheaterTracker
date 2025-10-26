@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Dosis:wght@200..800&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Dosis", sans-serif;
+}
+.back{
+    background-image: url("../img/background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.main{
+    padding: 0 5vw;
+    height: 80vh;
+    width: auto;
+    background: rgba(255, 255, 255, 0.17);
+    backdrop-filter: blur(9px);
+    -webkit-backdrop-filter: blur(9px);
+    border-radius: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.title{
+    margin-top: 1.5vh;
+    color: white;;
+    font-size: 5rem;
+}
+.inputCity input{
+    width: 15vw;
+    height: 5vh;
+    font-size: 1.5vh;
+    background-color: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.68);
+    border-radius: 2vh 0 0 2vh;
+    padding: 0 2vh;
+    color: white;
+}
+.inputCity input::placeholder {
+    color: white;
+    opacity: 1;
+}
+
+.inputCity button{
+    width: 5vw;
+    height: 5vh;
+    font-size: 1.5vh;
+    border-radius: 0 2vh 2vh 0;
+    border: none;
+}
+.inputCity button:hover{
+    background-color: rgb(194, 5, 236);
+    color: white;
+    cursor: pointer;
+}
+.cardWeather{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin: 3.5vh;
+}
+.cardWeather img{
+    width: 7vw;
+}
+.linear{
+    margin-top: 9vh;
+    display: flex;
+}
