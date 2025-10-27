@@ -1,7 +1,8 @@
 {
-  "default": "#",
-  "rain": "#",
-  "sun": "#",
-  "thunder": "#",
-  "wind": "#"
+  "partlyCloudy": "../img/default.png",
+  "sun": "../img/sun.png",
+  "cloudy": "../img/smallCloud.png",
+  "windy": "../img/windy.png",
+  "rain": "../img/smallRain.png",
+  "snow": "../img/snow.png"
 }
