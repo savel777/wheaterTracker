@@ -2,6 +2,8 @@ const getInput = document.getElementById("inputCity");
 const inputBtn=document.getElementById("inputButton");
 const temp =document.getElementById("temp");
 const todayDay=document.getElementById("todayDay");
+const searchUser =document.getElementById("findMe");
+let url;
 let status;
 (()=>{
     const dayNames = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
@@ -98,4 +100,17 @@ function statusIcon(howAreUp){
         }
         });
 }
+async function getOras(){
+    try{
+        const response =await fetch("https://ipapi.co/json");
+        if(!response.ok){
+            throw new Error(`Response status: ${response.status}`);
+        }
+        const result = await response.json();
+        getInput.value=result.city;
+    } catch (error){
+        console.error(error.message);
+    }
+}
+searchUser.addEventListener("click",getOras);
 

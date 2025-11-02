@@ -71,6 +71,17 @@
     width: 7vw;
 }
 .linear{
-    margin-top: 9vh;
+    margin-top: 1vh;
     display: flex;
+}
+.findMe{
+    margin-top: 1rem;
+    padding: 0.4rem 0.8rem;
+    border-radius: 1rem;
+    border: none;
+}
+.findMe:hover{
+    background-color: blueviolet;
+    color: white;
+    cursor: pointer;
 }
